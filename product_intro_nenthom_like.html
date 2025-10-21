@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nến Thơm — Giới thiệu sản phẩm</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#faf8f6;
+      --card:#ffffff;
+      --accent:#caa67a;
+      --muted:#6b6b6b;
+      --shadow: 0 6px 24px rgba(20,20,20,0.07);
+      --radius:14px;
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Segoe; margin:0; background:var(--bg); color:#111}
+    .container{max-width:var(--max-width); margin:32px auto; padding:0 20px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#f6e3cf);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    .cta{background:var(--accent);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:18px}
+    .hero-card{background:linear-gradient(180deg,rgba(255,255,255,0.7),rgba(255,255,255,0.5));border-radius:18px;padding:28px;box-shadow:var(--shadow)}
+    .kicker{display:inline-block;background:#fff;padding:6px 10px;border-radius:999px;font-weight:700;color:var(--muted);margin-bottom:12px}
+    h1{font-size:36px;margin:8px 0 12px;line-height:1.05}
+    p.lead{color:var(--muted);margin:0 0 16px}
+    .features{display:flex;gap:12px;margin-top:18px}
+    .feature{background:rgba(255,255,255,0.7);padding:10px 12px;border-radius:12px;font-weight:600;box-shadow:var(--shadow)}
+
+    .hero-image{border-radius:16px;overflow:hidden;box-shadow:var(--shadow);height:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#fff,#f7f0e8)}
+    .hero-image img{max-width:100%;height:auto;display:block}
+
+    /* Categories */
+    .categories{display:flex;gap:12px;margin-top:26px}
+    .cat{flex:1;background:var(--card);padding:12px;border-radius:12px;text-align:center;box-shadow:var(--shadow)}
+
+    /* Product grid */
+    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+    .card{background:var(--card);border-radius:12px;padding:14px;box-shadow:var(--shadow);transition:transform .18s ease}
+    .card:hover{transform:translateY(-6px)}
+    .thumb{height:170px;border-radius:10px;overflow:hidden;background:#f5f5f5;display:flex;align-items:center;justify-content:center}
+    .thumb img{width:100%;height:100%;object-fit:cover}
+    .meta{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+    .title{font-weight:700}
+    .price{font-weight:800;color:var(--accent)}
+    .tags{margin-top:8px;color:var(--muted);font-size:13px}
+
+    /* Reviews & contact */
+    .split{display:grid;grid-template-columns:1fr 340px;gap:18px;margin-top:30px}
+    .reviews{background:var(--card);padding:16px;border-radius:12px;box-shadow:var(--shadow)}
+    .review{padding:10px;border-radius:10px;background:linear-gradient(180deg,#fff,#fff);margin-bottom:10px}
+    .footer{margin-top:32px;padding:22px;background:#fff;border-radius:12px;box-shadow:var(--shadow);display:flex;justify-content:space-between;align-items:center}
+
+    /* Responsiveness */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .products{grid-template-columns:repeat(2,1fr)}
+      .split{grid-template-columns:1fr}
+      .hero-image{order:-1}
+    }
+    @media (max-width:560px){
+      .products{grid-template-columns:1fr}
+      nav{display:none}
+      .logo{width:44px;height:44px}
+      h1{font-size:28px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">NT</div>
+        <div>
+          <div style="font-weight:800">Nến Thơm</div>
+          <div style="font-size:13px;color:var(--muted)">Nến &amp; Tinh dầu cao cấp</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#">Trang chủ</a>
+        <a href="#products">Sản phẩm</a>
+        <a href="#collections">Bộ sưu tập</a>
+        <a href="#contact">Liên hệ</a>
+        <a class="cta" href="#">Mua ngay</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <span class="kicker">SẢN PHẨM MỚI</span>
+        <h1>Lan tỏa không gian — Nến thơm thủ công cao cấp</h1>
+        <p class="lead">Nến làm thủ công từ sáp thực vật tinh khiết, tinh dầu tự nhiên — thơm lâu, an toàn và thân thiện với môi trường.</p>
+        <div class="features">
+          <div class="feature">Sáp thực vật</div>
+          <div class="feature">Tinh dầu thiên nhiên</div>
+          <div class="feature">Thời gian cháy lâu</div>
+        </div>
+
+        <div class="categories">
+          <div class="cat">
+            <strong>Bán chạy</strong>
+            <div style="font-size:13px;color:var(--muted);margin-top:6px">Các mùi phổ biến</div>
+          </div>
+          <div class="cat">
+            <strong>Tinh dầu</strong>
+            <div style="font-size:13px;color:var(--muted);margin-top:6px">Khuyếch tán &amp; thiên nhiên</div>
+          </div>
+          <div class="cat">
+            <strong>Phụ kiện</strong>
+            <div style="font-size:13px;color:var(--muted);margin-top:6px">Đốt nến &amp; hộp quà</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <!-- Placeholder image: thay bằng ảnh thực tế của bạn -->
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1200&auto=format&fit=crop&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8" alt="Nến thơm"/>
+      </div>
+    </section>
+
+    <section id="products">
+      <h2 style="margin-top:28px">Sản phẩm nổi bật</h2>
+      <div class="products">
+        <div class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1200&auto=format&fit=crop&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8" alt="Candle 1"></div>
+          <div class="meta">
+            <div class="title">Nến Hương Oải Hương</div>
+            <div class="price">₫ 250.000</div>
+          </div>
+          <div class="tags">Sáp thực vật • 40 giờ cháy</div>
+        </div>
+
+        <div class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503602642458-232111445657?q=80&w=1200&auto=format&fit=crop&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8" alt="Candle 2"></div>
+          <div class="meta">
+            <div class="title">Nến Hương Hoa Hồng</div>
+            <div class="price">₫ 230.000</div>
+          </div>
+          <div class="tags">Tinh dầu thiên nhiên • Gợi cảm</div>
+        </div>
+
+        <div class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1526318472351-c75fcf070ee3?q=80&w=1200&auto=format&fit=crop&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8" alt="Candle 3"></div>
+          <div class="meta">
+            <div class="title">Hộp Quà Combo 3</div>
+            <div class="price">₫ 450.000</div>
+          </div>
+          <div class="tags">Quà tặng • Bao gồm hộp</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="split">
+      <div>
+        <div class="reviews">
+          <h3>Khách hàng nói gì</h3>
+          <div class="review">
+            <strong>Nguyễn A.</strong>
+            <div style="color:var(--muted);font-size:14px">"Mùi thơm nhẹ, cháy ổn và giao hàng nhanh. Rất yêu!"</div>
+          </div>
+          <div class="review">
+            <strong>Trần B.</strong>
+            <div style="color:var(--muted);font-size:14px">"Hộp quà đẹp, phù hợp làm quà tặng."</div>
+          </div>
+          <div class="review">
+            <strong>Lan C.</strong>
+            <div style="color:var(--muted);font-size:14px">"An toàn cho nhà có trẻ nhỏ, mùi dễ chịu."</div>
+          </div>
+        </div>
+      </div>
+
+      <aside id="contact">
+        <div class="reviews" style="text-align:left">
+          <h3>Liên hệ &amp; Hỗ trợ</h3>
+          <p style="color:var(--muted);margin-top:6px">303B Vũ Hữu, Thanh Xuân Bắc, Hà Nội</p>
+          <p style="margin:6px 0"><strong>Hotline:</strong> 0938 823 623</p>
+          <p style="margin:6px 0"><strong>Email:</strong> nenthom.com.vn@gmail.com</p>
+
+          <div style="margin-top:12px">
+            <a class="cta" href="#" style="display:inline-block">Xem toàn bộ sản phẩm</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <footer class="footer">
+      <div>
+        © <strong>Nến Thơm</strong> — Nến &amp; tinh dầu cao cấp
+      </div>
+      <div style="color:var(--muted);font-size:13px">Liên kết: Shopee · Lazada · Tiki</div>
+    </footer>
+
+  </div>
+</body>
+</html>
